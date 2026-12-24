@@ -10,6 +10,7 @@ Each incorrect guess reduces the number of remaining attempts.
 The game ends when the player guesses the entire word or makes 8 mistakes.
 # What I practiced:
 Working with strings and vectors.
+
 Reading data from external text files.
 Implementing functions and loops.
 Handling user input and validating characters.
